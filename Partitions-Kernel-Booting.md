@@ -20,9 +20,9 @@ TODO
 
 TODO
 
-### Task 2
+### Filesystem Images
 
-TODO
+create ISO from /etc, mount ISO
 
 ### Task 3
 

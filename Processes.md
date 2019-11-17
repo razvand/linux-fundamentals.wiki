@@ -15,17 +15,44 @@ TODO
 * isolation, namespaces, containers, groups
 * virtual address space, memory usage
 * resource limitations
+* processes and executables
+
+## Demos
+
+Use cases for process commands
+
+Sending signals, using dd
+
+Creating daemons
+
+tmux
+
+static vs dynamic executables
+
+time measurements, scheduling
 
 ## Tasks
 
-### Task 1
+### Process Information
 
-TODO
+use ps for process information
 
-### Task 2
+use pidstat for monitoring
 
-TODO
+ps vs pgrep
 
-### Task 3
+iotop
 
-TODO
+### Signals, Detaching, Daemons
+
+start bittorrent client with nohup
+
+run tmux
+
+### Processes and Executables
+
+run process from dynamic executable in chroot
+
+### Scheduling, Measurements
+
+nice, renice

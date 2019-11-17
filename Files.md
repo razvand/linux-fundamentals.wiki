@@ -14,17 +14,47 @@ TODO
 * file types
 * FHS
 * /dev, /proc
+* regex
+
+## Demos
+
+File information using ls, stat
+
+List files using find
+
+File names; command expansion vs xargs
+
+Redirections and pipes; total file size
+
+sleep 30 > a.txt
+sleep 30 < a.txt
+sleep 30 < a.txt > b.txt 2> c.txt
+cat | sleep 30 | cat
+
+regular expressions
 
 ## Tasks
 
-### Task 1
+### File Information and Listing
 
-TODO
+Listați primele 10 fișiere obișnuite (regular files) din ierarhia /etc (adică din toate directoarele, subdirectoarele și subdirectoarele acestora etc.) sortate în ordinea dimesiunii ocupate de fiecare fișier.
 
-### Task 2
+Find-based listing on file hierarchy
 
-TODO
+Dealing with weird file names
 
-### Task 3
+Matroshka archive
 
-TODO
+### Redirections and pipes
+
+echo 1 > /proc/sys/net/ipv4/ip_forward
+
+strace -e open ls -l ; redirect strace output
+
+### Regular Expressions
+
+grep exercises
+
+sed exercises
+
+parse bttrack.log files

@@ -15,15 +15,37 @@ TODO
 * digital certificates
 * firwarells, iptables
 
+## Demos
+
+Show network configurations, show services
+
+Check public IP address
+
 ## Tasks
 
-### Task 1
+### Network Configurations
 
-TODO
+Configure dummy0
 
-### Task 2
+Configure connection between VMs
 
-TODO
+Configure connection without mask
+
+Configure connection with different masks
+
+Configure connection with interface down
+
+Configure multiple addresses on interface
+
+### Network Services
+
+Configure connection between two virtual machines using netcat
+
+Open simple HTTP server
+
+Check bandwidth
+
+Use iperf
 
 ### Task 3
 
