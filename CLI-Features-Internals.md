@@ -40,40 +40,63 @@ command expansion, one liners
 
 ### Call Tracing
 
-ls vs ls -l
+Use `strace` to trace the `open` system call when running `ls` and `ls -l`. Notice what files are different. Why?
 
-trace internal vs external commands (trace execve)
+Use `strace` to connect to a running shell instance (you need the shell PID) and monitor the `execve` and `clone` system calls. Run some builtin command and some external commands and see the difference.
 
 ### Documenting for Commands and Command Options
 
-man write vs man 2 write
-man printf vs man 3 printf
-man read vs man 2 read
+Know about your `man` page sections. Run the commands below and notice the differences.
 
-hexdump for binary information
+    man write
+    man 2 write
+    man printf
+    man 3 printf
+    man read
+    man 2 read
 
-find manual example on looking for execution permissions for files in /sbin and /usr/sbin
+Create a binary file using the command below:
 
-use wget and save output to file and standard error to /dev/null
+    echo -en "\xaa\xbb\xcc\xdd\xee\xff" > my.bin
 
-create file with binary data (1024 zero, 1024 random, 1024 zero, 1024 from /bin/false offset 2048), dump using xxd
+Use `hexdump` to dump the information. Look in the manual page of `hexdump` to dump the information in `my.bin` to print `\xaa\xbb\xcc\xdd\xee\xff`.
+
+Look for the `EXAMPLES` section in the `find` manual page. Run the command that lists the files in `/sbin` and `/usr/sbin` folders that are executable but not readable.
+
+Download the page from [here](https://github.com/razvand/linux-fundamentals/wiki) and save it under the name `wiki.html`. Redirect standard error messages to `/dev/null`.
+
+Create a file with binary data (1024 bytes of zero, 1024 bytes of random, 1024 bytes of zero, 1024 bytes from `/bin/false` file starting from offset 2048). Dump the contents using `xxd`. Create binary data by using `dd` and corresponding options; use special files `/dev/urandom` and `/dev/zero`. As an example, the command below creates a 1024 bytes file full of random data:
+
+    dd if=/dev/urandom of=file bs=1024 count=1
 
 ### Startup Scripts
 
-persistent alias configuration
+Add a persistent alias configuration for `go` and `open` aliases running the command `xdg-open`.
 
-new prompt
+Create a persistent prompt configuration on a prompt you like. Use the `PS1` environment variable. Create your prompt [here](http://ezprompt.net/).
 
-add Python pip install to PATH
+Intall [grip]() using the command
+
+    pip install --user grip
+
+`grip` is installed in `/home/student/.local/bin`. Persistently add `/home/student/.local/bin` to `PATH`. Run `grip`.
 
 ### Keyboard Shortcuts
 
-fdisk -l, needs sudo
+Run `fdisk -l` to list partitions. It doesn't work; you need to run `sudo fdisk -l`. Update the command above with as few actions as possible.
 
-which md5sum; package where md5sum executable is located
+If we want to find out which package does a file belong to, you would run
+
+    dpkg -S /path/to/file
+
+Run the command below to give you the path to the executable for the `md5sum` command:
+
+    which md5sum
+
+Make the smallest number of changes to give you the package that the `md5sum` executable belongs to.
 
 ### Command Expansion, One-Liners
 
-create 100 files
+Use a one-liner to create `100` files.
 
-create 100 files with random content
+Use a one-liner to create `100` files with random content. Use `dd` and `split` command.
