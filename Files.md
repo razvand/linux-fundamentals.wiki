@@ -4,9 +4,16 @@ TODO
 
 ## Contents
 
-TODO
-TODO
-TODO
+* file descriptors
+* redirections and pipes review
+* process substitution
+* lsof
+* fuser
+* opening files
+* file permissions
+* file types
+* FHS
+* /dev, /proc
 
 ## Tasks
 

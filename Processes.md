@@ -4,9 +4,17 @@ TODO
 
 ## Contents
 
-TODO
-TODO
-TODO
+* process attributes, PCB
+* daemonizing: nohup, disown, dtach
+* signals, kill, pkill
+* process monitoring
+* scheduling, times
+* ltrace, strace
+* nice, renice
+* perf
+* isolation, namespaces, containers, groups
+* virtual address space, memory usage
+* resource limitations
 
 ## Tasks
 

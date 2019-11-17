@@ -4,9 +4,20 @@ TODO
 
 ## Contents
 
-TODO
-TODO
-TODO
+* system information, system investigation
+* running a command, fork + exec
+* PATH
+* startup scripts
+* keyboard shortcuts
+* history
+* command completion
+* shell builtins, commands
+* aliases
+* foreground, background
+* redirection
+* pipes
+* one liners
+* command expansion
 
 ## Tasks
 
