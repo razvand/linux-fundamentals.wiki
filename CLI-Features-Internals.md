@@ -1,6 +1,8 @@
 # CLI Features and Internals
 
-TODO
+The command line is traditionally the way the user interacts with the operating system. Though less user friendly than the GUI, the CLI is more resource friendly and provides features that makes it is easy to rapidly complete tasks: command chaining, scripting, keyboard shortcuts, command completion.
+
+In this section we look into the most important CLI features in Linux. We focus on Bash, but they should work on other shells as well. We spend time on the anatomy of the shell and best ways to do our chores. The OS/shell provide multiple commands and ways to do a task; if we are aware of the options they provide we can choose the one that's best suited to our needs.
 
 ## Contents
 

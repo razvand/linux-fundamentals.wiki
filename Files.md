@@ -1,6 +1,8 @@
 # Working with Files
 
-TODO
+Files are the most visibile part of the operating system. We use file to store configuration information, to store data and to store programs / applications. Files are structured in a hierarchical fashion called the file system.
+
+In this section we into how files are typically handled in the operating systems and focus on Linux and Linux commands. We look into the internals of file handling, common scenarios and common pitfalls. We show commond commands and shell features dealind with files (such as redirection). We deal with both files (creating, moving, deleting, listing) and file content (pattern matching, selecting, replacing).
 
 ## Contents
 

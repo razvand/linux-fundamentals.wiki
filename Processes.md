@@ -1,11 +1,13 @@
 # Working with Processes
 
-TODO
+Almost every action happenning in an operating system is (part of) a process. A process is the abstraction of activity in the operating system: it gets created from a program / executable that stores the action action, it uses computing resources (memory, CPU, I/O) and ends up with a result.
+
+Understanding how processes work is essential for efficient use of computing resources. In this section we look into the internals of process creation, process interaction, monitoring and running. We look into security-related features such as isolation and limitations and how we can trace, debug and profile processes.
 
 ## Contents
 
 * process attributes, PCB
-* daemonizing: nohup, disown, dtach
+* daemonizing: nohup, disown, dtach, tmux
 * signals, kill, pkill
 * process monitoring
 * scheduling, times
