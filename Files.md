@@ -28,18 +28,16 @@ File names; command expansion vs xargs
 
 Redirections and pipes; total file size
 
-sleep 30 > a.txt
-sleep 30 < a.txt
-sleep 30 < a.txt > b.txt 2> c.txt
-cat | sleep 30 | cat
+    sleep 30 > a.txt
+    sleep 30 < a.txt
+    sleep 30 < a.txt > b.txt 2> c.txt
+    cat | sleep 30 | cat
 
 regular expressions
 
 ## Tasks
 
 ### File Information and Listing
-
-List the first 10 regular files in the `/etc` hierarchy (i.e. including files in folders, subfolders, subsubfolder) sorted by size.
 
 Enter the `find/` subfolder. Let's first create a hierarchy using the command:
 
@@ -63,12 +61,12 @@ We can apply certain operations to a given files, such as the ones below:
     find etc/ -type f -exec stat -c "%s,%n" {} \; | sort -n
     find etc/ -type f -exec stat -c "%s,%n" {} \; | sort -n | tail -10
 
-**TODO**: Remove all symbolic entriesin `etc/` starting with `a`.
+**TODO**: Remove all symbolic entries in `etc/` starting with `a`.
 
 We can select certain entries after permisions. For example, to list all files with execution permissions for all users, we use:
 
-    find etc/ -type f -perm /111
-    find etc/ -type f -perm /111 -exec ls -l {} \;
+    find etc/ -type f -perm -111
+    find etc/ -type f -perm -111 -exec ls -l {} \;
 
 **TOOD**: Remove execution permissions for all above files.
 
@@ -85,9 +83,9 @@ Create 2-3 files with space characters (blanks) in their names in `etc/`. Add so
 
 Get the contents from the `loki` file. It's a matroshka file using compressed / archived files one into the other.
 
-### Redirections, Pipes, One Liners
+List the first 10 regular files in the `/etc` hierarchy (i.e. including files in folders, subfolders, subsubfolder) sorted by size.
 
-As the `student` user, use redirection to write `1` in the `/proc/sys/net/ipv4/ip_forward` file. Write `0` in the `/proc/sys/kernel/randomize_va_space` file.
+### Redirections, Pipes, One Liners
 
 Use the command below to trace system calls for `ls -l`:
 
@@ -95,7 +93,7 @@ Use the command below to trace system calls for `ls -l`:
 
 Redirect `ls` output to `ls.out` and `strace` output to `strace.out`.
 
-Run the two commands below to create files and folder:
+Run the two commands below to create files and folders:
 
     for i in $(seq -f "%02g" 1 3); do touch test-"$i".txt; done
     for i in $(seq -f "%02g" 0 12); do mkdir uso-curs-"$i"; done
@@ -104,7 +102,7 @@ We used a one-liner to create files and folders.
 
 **TODO**: Write a one-liner that creates 13 folders and in each folder creates a subfolder named `slides/` and two files called `notes.txt` and `resources.txt`.
 
-Access the `rename/` subfolder. Copy files in `src/` în the current folder:
+Access the `rename/` subfolder. Copy files in `src/` in the current folder:
 
     cp src/* .
 
@@ -120,6 +118,8 @@ Remove new files and copy them again from the `src/` folder:
 **TODO**: Write a one-liner that add the `_uso` suffix for all `.c` files. That is `ptr.c` becomes `ptr_uso.c`. Use the `basename` command.
 
 Access the `update-name/` subfolder. Rename all files from `1.tex`, `2.tex`, ..., `20.tex` to `01.tex`, `02.tex`, ..., `20.tex`.
+
+As the `student` user, use redirection to write `1` in the `/proc/sys/net/ipv4/ip_forward` file. Write `0` in the `/proc/sys/kernel/randomize_va_space` file.
 
 ### Regular Expressions
 
