@@ -46,7 +46,7 @@ The new disk should be under `/dev/sdb`. Create three partitions on the disk; ch
 
 Format the partitions using EXT4, NTFS and VFAT (FAT32) respectivelly. Do `mkfs<TAB><TAB>` in the command line to look for the approapriate tools.
 
-Mount the three partitions under `/mnt/sdb1`, `/mnt/sdb2`, /mnt/sdb3`.
+Mount the three partitions under `/mnt/sdb1`, `/mnt/sdb2`, `/mnt/sdb3`.
 
 Find out the UUID of the three partitions.
 
@@ -56,13 +56,13 @@ Mount the three partitions permanently using `/etc/fstab`. Reboot the virtual ma
 
 Create an `.iso` file from the `/etc` hierarchy. Use `mkisofs` for that. Mount the ISO file into a local folder; it's mounted read-only. Then unmount it.
 
-For testing purposes or for virtualization/emulation or simulations we can create filesystems inside files, similar to the VDI disk file we created above for the virtual machine. Create a file of size 200M filled with zeroes; use `dd`. Format the file using EXT4. Then mount the file into a local folder, check the contents and unmount it.
+For testing purposes or for virtualization/emulation or simulations we can create filesystems inside files, similar to the VDI disk file we created above for the virtual machine. Create a file of size 200 MB filled with zeroes; use `dd`. Format the file using EXT4. Then mount the file into a local folder, check the contents and unmount it.
 
 ### GRUB Configuration
 
 Configure GRUB in `/etc/default/grub` for the following:
   * the boot menu should **not** be hidden (i.e. comment out the `hidden` line in the configuration file)
-  * the timeout should be 30 seconds
+  * the timeout should be `30` seconds
   * there should be no splash option and the booting process should be `verbose` not `quiet`
 
 Apply configurations by running:
