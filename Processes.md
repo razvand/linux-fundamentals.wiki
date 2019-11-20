@@ -80,7 +80,7 @@ Do the same thing for the commands:
 
 Explain the differences.
 
-Access the `yield/` folder. See the `yield.c` and the `run-many` files. Use `make` to compile the C source code. The run the `run-many` script with different arguments:
+Access the `yield/` folder. See the `yield.c` and the `run-many` files. Use `make` to compile the C source code. Then run the `run-many` script with different arguments:
 
     ./run-many 1
     ./run-many 2
@@ -90,4 +90,4 @@ Access the `yield/` folder. See the `yield.c` and the `run-many` files. Use `mak
 
 Explain the results.
 
-Access the `nice/` folder. See the `cpu.c` and the `start-all` files. Use `make` to compile the C source code. The run the `start-all` script. Explain the results.
+Access the `nice/` folder. See the `cpu.c` and the `start-all` files. Use `make` to compile the C source code. Then run the `start-all` script. Explain the results.
