@@ -1,6 +1,8 @@
 # Network Configuration and Protocols
 
-TODO
+Systems nowadays are interconnected globally through the Internet. We can instantaneously connect to a server in Asia or America. These relies on having dedicated hardware equipments to physically connect systems (such as network cards, routers, switches, access points), network protocols to ensure logical connection and client and server applications that enable users to work, communicate, entertain in the global network.
+
+In this section we show the common ways of investigating the network configuration of Linux systems, updating the configuration and using it to access and provide services in the network. We use tools for configuring and investigating the nework and actual client or server applications that are used to directly benefit the user.
 
 ## Contents
 
@@ -13,13 +15,17 @@ TODO
 * SSH, ssh, scp, ssh key authentication
 * HTTP, wget, curl
 * digital certificates
-* firwarells, iptables
+* firewalls, iptables
 
 ## Demos
 
 Show network configurations, show services
 
 Check public IP address
+
+Download with wget, download with curl, show certificates
+
+Do SSH connections
 
 ## Tasks
 
@@ -47,6 +53,10 @@ Check bandwidth
 
 Use iperf
 
-### Task 3
+### SSH
 
-TODO
+connect through SSH
+
+public key configuration for SSH connection
+
+using scp to copy
