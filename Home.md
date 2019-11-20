@@ -16,6 +16,10 @@ Contents are on the wiki and source code (demos, skeleton code for tasks) are in
 git clone https://github.com/razvand/linux-fundamentals.git
 ```
 
+We use virtual machines [here](http://titan.cs.pub.ro/~razvan/training/linux/) as a common environment for the training:
+  * `USO.ova` is the main virtual machine
+  * we use `USO_tom_jerry.ova` (virtual appliance with two connected virtual machines: `tom` and `jerry`) for the [networking chapter](https://github.com/razvand/linux-fundamentals/wiki/Network-Configuration-and-Protocols)
+
 ## Chapters
 
 [Chapter 1: CLI Features and Internals](https://github.com/razvand/linux-fundamentals/wiki/CLI-Features-Internals)
