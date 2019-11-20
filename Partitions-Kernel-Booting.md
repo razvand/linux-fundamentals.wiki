@@ -32,20 +32,41 @@ systemd commands
 
 ## Tasks
 
+### Special Device Files
+
+Look for all the device files in `/dev/` and look for those with the major number `1`. What is each device useful for? Look for `man` pages for these devices and test their purpose using `cat` or `dd` or `echo`.
+
 ### Disk Management
 
-add a new disk to virtual machine; partition, format, mount
+Investigate the disk and filesystems in the virtual machine. Look for disk names, number of partitions, UUIDs, file system. Check the `/etc/fstab` file.
 
-add entry in /etc/fstab
+We aim to add a new disk and configure it properly in the virtual machine. First shut down the virtual machine. Then right-click the virtual machine entry and go to `Settings -> Storage -> Controller: SATA -> Add hard disk -> Create New Disk -> VDI -> Dynamically allocated". Use 2GB for the new disk. Now start the virtual machine again.
+
+The new disk should be under `/dev/sdb`. Create three partitions on the disk; choose any size you want.
+
+Format the partitions using EXT4, NTFS and VFAT (FAT32) respectivelly. Do `mkfs<TAB><TAB>` in the command line to look for the approapriate tools.
+
+Mount the three partitions under `/mnt/sdb1`, `/mnt/sdb2`, /mnt/sdb3`.
+
+Find out the UUID of the three partitions.
+
+Mount the three partitions permanently using `/etc/fstab`. Reboot the virtual machine and see if if works.
 
 ### Filesystem Images
 
-create ISO from /etc, mount ISO
+Create an `.iso` file from the `/etc` hierarchy. Use `mkisofs` for that. Mount the ISO file into a local folder; it's mounted read-only. Then unmount it.
 
-create image file, format as ext4, mount, unmount
+For testing purposes or for virtualization/emulation or simulations we can create filesystems inside files, similar to the VDI disk we created above. Create a file of size 200M filled with zeroes; use `dd`. Format the file using EXT4. Then mount the file into a local folder, check the contents and unmount it.
 
 ### GRUB Configuration
 
-add grub timeout
+Configure GRUB in `/etc/default/grub` for the following:
+  * the boot menu should **not** be hidden (i.e. comment out the `hidden` line in the configuration file)
+  * the timeout should be 30 seconds
+  * there should be no splash option and the booting process should be `verbose` not `quiet`
 
-add verbose to grub
+Apply configurations by running:
+
+    sudo update-grub
+
+The reboot the system and see if the new boot menu corresponds to the above requirements.
