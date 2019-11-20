@@ -31,32 +31,52 @@ Do SSH connections
 
 ### Network Configurations
 
-Configure dummy0
+The `dummy` kernel module allows use to create virtual network devices for testing. They have no impact on actual network connectivity so they make the perfect playground. Create two `dummy` interfaces using the command:
 
-Configure connection between VMs
+    sudo modprobe dummy numdummies=2
 
-Configure connection without mask
+List all network interfaces and find the names of the `dummy` interfaces.
 
-Configure connection with different masks
+Add address `1.1.1.1/24` on the first dummmy interface. Add address `2.2.2.2/24` on the second dummy interface. Add new addresses of your choice on each dummy interfaces. Put interfaces up.
 
-Configure connection with interface down
+Remove on IP address from each dummy interface. Put interfaces down. List interfaces.
 
-Configure multiple addresses on interface
+Remove the dummy interfaces by removing the `dummy` kernel module:
+
+    sudo modprobe -r dummy
+
+List all network interfaces and notice the `dummy` interfaces are no longer present.
+
+We want to make a connection between the two VMs. The interfaces `enp0s9` in each virtual machine (`tom` and `jerry`) are virtually connected.
+
+Add the address `4.4.4.1/24` to the `enp0s9` on `tom` and the address `4.4.4.2/24` to the `enp0s9` on `jerry`. Put the interfaces up and use `ping` to see if a connection is enabled.
+
+We will use the `enp0s9`-based connection between `tom` and `jerry` for the scenarios below.
+
+Please bear in mind the following **common pitfalls** when doing network configuration:
+  * configuring the IP address on the interface but omitting the network mask (i.e. using `4.4.4.1` without using `/24`)
+  * configuring IP addresses but using differing masks on connected peers
+  * configuring the IP address on the interface but omitting to put the interface up
+  * configuring multiple IP addresses on the interface when only one is required
 
 ### Network Services
 
-Configure connection between two virtual machines using netcat
+`netcat` is a swiss army knife for low-level network operations. We can use `netcat` to create a simple connection between two peers. Run `netcat` in server (i.e. _listening_ mode) on `tom` and then connect using `netcat` in client mode from `jerry`. Exchange some messages between the two.
 
-Open simple HTTP server
+More than netcat we can run a web server. Run a web server on `tom` using the command:
 
-Check bandwidth
+    python3 -m http.server
 
-Use iperf
+The use `wget` to get the main web page from `jerry`.
+
+Install and use `speedtest-cli` to find out the download and upload speed for your Internet connection.
+
+The find the network bandwidth between two peers we can use the `iperf` tool. Run `iperf` in server mode on `tom` and in client mode on `jerry` and see what is the network bandwidth between the two virtual machines.
 
 ### SSH
 
-connect through SSH
+Connect through SSH from `student@tom` to `student@jerry` and viceversa.
 
-public key configuration for SSH connection
+Create an SSH private/public key in `student@tom` and one in `student@jerry` and configure them to allow public key authentication in both directions.
 
-using scp to copy
+Use `scp` on `student@tom` to download a file from and upload a file to `student@jerry`.
