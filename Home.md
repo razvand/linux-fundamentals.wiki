@@ -31,3 +31,5 @@ We use virtual machines [here](http://titan.cs.pub.ro/~razvan/training/linux/) a
 [Chapter 4: Partitions, Kernel and Booting](https://github.com/razvand/linux-fundamentals/wiki/Partitions-Kernel-Booting)
 
 [Chapter 5: Network Configuration and Protocols](https://github.com/razvand/linux-fundamentals/wiki/Network-Configuration-and-Protocols)
+
+[Chapter 6: Linux Development Environment](https://github.com/razvand/linux-fundamentals/wiki/Linux-Development-Environment)
