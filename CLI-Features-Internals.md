@@ -238,9 +238,9 @@ rm $(seq -f "file-%02g.txt" 1 20)                    # Remove files named file-0
 
 We call these tied commands that can be run in a single line **one-liners**.
 
-**TODO**: Use a one-liner to create `100` files.
+**TODO**: Use a one-liner to create `100` files named `test-XYZ.txt` where `XYZ` is `001`, `002`, `003`, ..., `099`, `100`.
 
-**Tough**: Use a one-liner to create `100` files with random content. Use `dd` and `split` command.
+**Tough**: Use a one-liner to create `100` files named `f-XYZ.dat` with random content. Use `dd` and `split` command.
 
 ## Summary Questions
 
