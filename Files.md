@@ -52,7 +52,7 @@ Let's use the commands below to show certain entries:
     find etc/ -type f -name 'a*'
     find etc/ -type f -name 'a*.*'
 
-**TODO**: List all symbolic entries in `etc/`. List all symbolic entries starting with `a`.
+**TODO**: List all symbolic links in `etc/`. List all symbolic links starting with `a`. **Hint**: Symbolic links are `-type l`.
 
 We can apply certain operations to a given files, such as the ones below:
 
@@ -61,7 +61,7 @@ We can apply certain operations to a given files, such as the ones below:
     find etc/ -type f -exec stat -c "%s,%n" {} \; | sort -n
     find etc/ -type f -exec stat -c "%s,%n" {} \; | sort -n | tail -10
 
-**TODO**: Remove all symbolic entries in `etc/` starting with `a`.
+**TODO**: Remove all symbolic links in `etc/` starting with `a`.
 
 We can select certain entries after permisions. For example, to list all files with execution permissions for all users, we use:
 
@@ -77,21 +77,72 @@ We can select files after access time, such as:
 
 **TODO**: List all files of size `0`. Then list all files with size greater than `20KB`. Use the `-size` option for the `find` command.
 
-Create a zip archive with all files with the `.conf` extension in `/etc/`.
+**TODO**: List the first 10 regular files (i.e. `-type f`) in the `/etc` hierarchy (i.e. including files in folders, subfolders, subsubfolder) sorted by size.
 
-Create 2-3 files with space characters (blanks) in their names in `etc/`. Add some random data to them. Compute the sum of the size of all files in `etc/`.
+**Tough**: Create 2-3 files with space characters (blanks) in their names in `etc/`. Add some random data to them. Compute the sum of the size of all files in `etc/`.
 
-Get the contents from the `loki` file. It's a matroshka file using compressed / archived files one into the other.
+### Archives
 
-List the first 10 regular files in the `/etc` hierarchy (i.e. including files in folders, subfolders, subsubfolder) sorted by size.
+Archives are collections of files. Archiving tools will often include compression.
 
-### Redirections, Pipes, One Liners
+Archive operations are: creating/packing, unpacking and listing contents.
+
+We usually create `.zip`, `.tar`, and `.tar.gz` files. Use the commands below to create archive files:
+
+```
+tar cvf qemu-share.tar /usr/share/qemu
+tar czvf qemu-share.tar.gz /use/share/qemu
+zip -r qemu-share.zip /usr/share/qemu
+```
+
+We list archive contents using the commands below:
+
+```
+tar tf qemu-share.tar
+tar tzf qemu-share.tar.gz
+unzip -l qemu-share.zip
+```
+
+We unpack archive files using the commands below:
+
+```
+tar xvf qemu-share.tar
+tree usr
+rm -fr usr
+
+tar xzvf qemu-share.tar.gz
+tree usr
+rm -fr usr
+
+unzip qemu-share.zip
+tree usr
+```
+
+**TODO**: Create a `.tar`, a `.tar.gz` and a `.zip` archive with all files in `/etc/`. List archive contents.
+
+**TODO**: Create a `.tar`, a `.tar.gz` and a `.zip` archive with your work folder for this training.
+
+**TODO**: Create a `.zip` archive with all files with the `.conf` extension in `/etc/`.
+
+**Tough**: Get the contents from the `loki` file. It's a matroshka file using compressed / archived files one into the other.
+
+### Redirections and Pipes
+
+We use `command > file` to redirect the output of `command` to `file`. We use `command 2> file` to redirect the error output of `command` to file.
+
+**TODO**: Redirect the output of the `ps -ef` command in the file `processes.lst`.
+
+**TODO**: Append the output of the `ls /proc` command to the file `processes.lst`.
+
+**TODO**: Redirect the output of the `lsof -p $$` command to the file `open-files.txt`.
 
 Use the command below to trace system calls for `ls -l`:
 
     strace -e open ls -l
 
-Redirect `ls` output to `ls.out` and `strace` output to `strace.out`.
+**TODO**: Redirect `ls` output (i.e. standard output) to `ls.out` and `strace` output (i.e. standard error) to `strace.out`.
+
+### One Liners
 
 Run the two commands below to create files and folders:
 
@@ -117,9 +168,9 @@ Remove new files and copy them again from the `src/` folder:
 
 **TODO**: Write a one-liner that add the `_uso` suffix for all `.c` files. That is `ptr.c` becomes `ptr_uso.c`. Use the `basename` command.
 
-Access the `update-name/` subfolder. Rename all files from `1.tex`, `2.tex`, ..., `20.tex` to `01.tex`, `02.tex`, ..., `20.tex`.
+**TODO**: Access the `update-name/` subfolder. Rename all files from `1.tex`, `2.tex`, ..., `20.tex` to `01.tex`, `02.tex`, ..., `20.tex`.
 
-As the `student` user, use redirection to write `1` in the `/proc/sys/net/ipv4/ip_forward` file. Write `0` in the `/proc/sys/kernel/randomize_va_space` file.
+**Tough**: As the `student` user, use redirection to write `1` in the `/proc/sys/net/ipv4/ip_forward` file. Write `0` in the `/proc/sys/kernel/randomize_va_space` file.
 
 ### Regular Expressions
 
@@ -130,7 +181,7 @@ We want to use regular expressions to parse the `students.csv` files. Use `grep`
 * students in group 315CC whose second grade starts with `7` (the second of of the three grade columns)
 * students in group 315CC whose third grade starts with `6` (the last of of the three grade columns)
 
-Access the `diacritics/` subfolder. In the `in/` subfolder there are files using old diacritics (_cedilla below_); we want to use newer diacritics (_comma below_), as in the `expected/` subfolder. The complete list is in the `diacritice_ro.txt` file.
+**TODO**: Access the `diacritics/` subfolder. In the `in/` subfolder there are files using old diacritics (_cedilla below_); we want to use newer diacritics (_comma below_), as in the `expected/` subfolder. The complete list is in the `diacritice_ro.txt` file.
 
 Use the command below to see the binary code for the diacritics:
 
@@ -140,6 +191,6 @@ In the `solution` script you have the `sed` command to convert the `ş` diacriti
 
 **TODO**: Extend the `solution` script to conver the other diacritics: `ţ`, `Ş` și `Ţ`.
 
-Create the `lab-01.wiki`, `lab-02.wiki`, ..., `lab-20.wiki` files starting from the `template.wiki` file. They will have the same content except for the title line which will have a corresponding lab index.
+**TODO** Create the `lab-01.wiki`, `lab-02.wiki`, ..., `lab-20.wiki` files starting from the `template.wiki` file. They will have the same content except for the title line which will have a corresponding lab index.
 
-The `bttrack.log` file stores logging information from a BitTorrent server. Parse the file to only list the download size, IP address of peer and client name. Only parse lines that contain the `/GET /announce` string.
+**TODO**: The `bttrack.log` file stores logging information from a BitTorrent server. Parse the file to only list the download size, IP address of peer and client name. Only parse lines that contain the `/GET /announce` string.
