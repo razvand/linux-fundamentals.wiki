@@ -59,6 +59,42 @@ regular expressions
 
 **TODO**: List the hierarchy (all files, subfolders, files in subfolders, subfolders in subfolders etc.) of the `~/razvand/memories/` in two different ways, i.e. by using `tree` with two different arguments.
 
+### Script Listing
+
+The `do-list` script in `~/razvand/` lists the contents of the current folder, or, if an argument is provided, the contents of the folders passed as argument.
+
+For example:
+
+```
+thales@vmx:~$ cd razvand
+
+thales@vmx:~/razvand$ ./do-list
+another-one  do-list  first-one  house  memories  myscript  old-memories  symlink
+
+thales@vmx:~/razvand$ ./do-list memories
+books  movies  places
+
+thales@vmx:~/razvand$ cd ..
+
+thales@vmx:~$ razvand/do-list
+B_Cainaru     Daniel_B  alex_s   bogdand  costi       cristina  mihaela_smuc  raulc    silviu   vanin
+Craciunica_B  Dragos1   andreea  cosmina  cristian_u  dragos    movie         razvand  teodorm  vlad
+
+thales@vmx:~$ razvand/do-list razvand
+another-one  do-list  first-one  house  memories  myscript  old-memories  symlink
+
+thales@vmx:~$ razvand/do-list razvand/memories/
+books  movies  places
+```
+
+**TODO**: Use the `do-list` Do the following:
+
+* List the contents of the home folder.
+* List the contents of the `/usr/share/man` folder.
+* List the contents of the `/usr/share/man` while in the `/usr/share` folder.
+* List the contents of the `/usr/share/man` while in the `/var/lib` folder.
+* List the contents of the `/usr/share/man` while in the home folder.
+
 ### File Hierarchy
 
 If not already created, create a folder named after you.
