@@ -37,6 +37,40 @@ regular expressions
 
 ## Tasks
 
+### Listing
+
+**TODO**: List the contents of the home folder.
+
+**TODO**: List the contents of the home folder in at least three different ways, i.e. by using `ls` with three different arguments.
+
+**TODO**: List the contents of the root directory (''/'').
+
+**TODO**: List the contents of the root directory in two different ways (''/'').
+
+**TODO**: List the contents of the `~/razvand/` folder.
+
+**TODO**: List the contents of the `~/razvand/memories/` folder.
+
+**TODO**: List the contents of the `~/razvand/memories/` in two different ways.
+
+**TODO**: List the hierarchy (all files, subfolders, files in subfolders, subfolders in subfolders etc.) of the `~/razvand/` folder. Use `tree`.
+
+**TODO**: List the hierarchy (all files, subfolders, files in subfolders, subfolders in subfolders etc.) of the `~/razvand/memories/` folder. Use `tree`.
+
+**TODO**: List the hierarchy (all files, subfolders, files in subfolders, subfolders in subfolders etc.) of the `~/razvand/memories/` in two different ways, i.e. by using `tree` with two different arguments.
+
+### File Hierarchy
+
+If not already created, create a folder named after you.
+
+**TODO**: Create a hierarchy in your folder identical to the one in `~/razvand/memories/`. Folder must have the same contents (files and folders). Files must have the same content (text).
+
+**TODO**: Create a hierarchy in your folder identical to the one in `~/razvand/first-one/`. Folder must have the same contents (files and folders). Files must have the same content (text).
+
+**TODO**: Create a hierarchy in your folder identical to the one in `~/razvand/second-one/`. Folder must have the same contents (files and folders). Files must have the same content (text).
+
+**TODO**: Create a copy of the `memories/` folder in another folder named `old-memories/`. Update that folder to match the contents of the folder `~/razvand/old-memories/`. Do not creat the folder from zero, update the contents of the copied folder.
+
 ### File Information and Listing
 
 Enter the `find/` subfolder. Let's first create a hierarchy using the command:
