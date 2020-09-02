@@ -176,9 +176,13 @@ strace -e openat ls
 
 ### Startup Scripts
 
-**Note**: The easiest way to edit files is to use nano.
+**Note**: The easiest way to edit files is to use `nano`.
+
+<!---
 
 **TODO**: Edit the `~/.bash_aliases` file and add a persistent alias configuration for the `open` alias running the command `xdg-open`. Use the `alias` shell builtin, see the examples already in `~/.bash_aliases`. Start a new terminal and see if the new alias (`open`) works.
+
+--->
 
 **TODO**: Edit the `~/.bashrc` file and create a persistent prompt configuration on a prompt you like. Use the `PS1` environment variable. Create your prompt [here](http://ezprompt.net/). Start a new terminal to see if the new prompt works.
 
