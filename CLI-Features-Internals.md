@@ -133,7 +133,7 @@ Create a binary file named `my.bin` using the command below:
 
 **TODO**: Download the page from [here](https://github.com/razvand/linux-fundamentals/wiki) and save it under the name `wiki.html`. Redirect standard error messages to `/dev/null`. Use `wget`. Then use `curl`. Look into the manual page or search the Internet on how to do it.
 
-**TODO**: Use the `dd` tool to create file named `rainbow.dat` with binary data (1024 bytes of zero, 1024 bytes of random, 1024 bytes of zero, 1024 bytes from `/bin/false` file starting from offset 2048). Dump the contents using `xxd`. Create binary data by using `dd` and corresponding options; use special files `/dev/urandom` and `/dev/zero`. As an example, the command below creates a 1024 bytes file full of random data:
+**TODO (tough)**: Use the `dd` tool to create file named `rainbow.dat` with binary data (1024 bytes of zero, 1024 bytes of random, 1024 bytes of zero, 1024 bytes from `/bin/false` file starting from offset 2048). Dump the contents using `xxd`. Create binary data by using `dd` and corresponding options; use special files `/dev/urandom` and `/dev/zero`. As an example, the command below creates a 1024 bytes file full of random data:
 
     dd if=/dev/urandom of=file bs=1024 count=1
 
@@ -246,7 +246,7 @@ We call these tied commands that can be run in a single line **one-liners**.
 
 **TODO**: Use a one-liner to create `100` files named `test-XYZ.txt` where `XYZ` is `001`, `002`, `003`, ..., `099`, `100`.
 
-**Tough**: Use a one-liner to create `100` files named `f-XYZ.dat` with random content. Use `dd` and `split` command.
+**TODO (tough)**: Use a one-liner to create `100` files named `f-XYZ.dat` with random content. Use `dd` and `split` command.
 
 ## Summary Questions
 
