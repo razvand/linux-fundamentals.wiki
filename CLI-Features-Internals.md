@@ -125,7 +125,9 @@ Create a binary file named `my.bin` using the command below:
 
     echo -en "\xaa\xbb\xcc\xdd\xee\xff" > my.bin
 
-**TODO**: Show the binary contents of `my.bin` using the `xxd` and (separately) the `hexdump` command.
+**TODO**: Show the contents of the `my.bin` file using the `cat` utility. Why isn't anything shown?
+
+**TODO**: Show the binary contents of the `my.bin` file using the `xxd` utility and (separately) the `hexdump` utilities.
 
 **TODO**: Look for the `EXAMPLES` section in the `find` manual page. Run the command that lists the files in `/sbin` and `/usr/sbin` folders that are executable but not readable.
 
