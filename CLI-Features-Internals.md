@@ -212,7 +212,11 @@ Summary of shell keyboard shortcuts:
 * `!!`: the last command
 * `Alt+.`: the last argument of the last command
 
+<!---
+
 **TODO**: Run `fdisk -l` to list partitions. It doesn't work; you need to run `sudo fdisk -l`. Update the command above with as few actions as possible.
+
+--->
 
 If we want to find out which package does a file belong to, you would run
 
