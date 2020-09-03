@@ -109,7 +109,27 @@ If not already created, create a folder named after you.
 
 ### File Information and Listing
 
-Enter the `find/` subfolder. Let's first create a hierarchy using the command:
+If you haven't already cloned the repository clone it using the command:
+
+```
+git clone https://github.com/razvand/linux-fundamentals.git
+```
+
+Enter the `linux-fundamentals/` folder, then enter the `files-02/` subfolder, then the `find/` subfolder.
+
+```
+$ cd linux-fundamentals/
+$ ls
+01-cli  02-files  03-processes  04-boot  05-network  LICENSE  README.md
+$ cd 02-files/
+$ ls
+bttrack.log  diacritics  find  loki  rename  students.csv  template.wiki  update-name
+$ cd find/
+$ ls
+etc.tar.gz
+```
+
+Let's first create a hierarchy using the command:
 
     tar xf etc.tar.gz
 
@@ -152,6 +172,14 @@ We can select files after access time, such as:
 **Tough**: Create 2-3 files with space characters (blanks) in their names in `etc/`. Add some random data to them. Compute the sum of the size of all files in `etc/`.
 
 ### Archives
+
+If you haven't already cloned the repository clone it using the command:
+
+```
+git clone https://github.com/razvand/linux-fundamentals.git
+```
+
+Enter the `linux-fundamentals/` folder.
 
 Archives are collections of files. Archiving tools will often include compression.
 
@@ -223,7 +251,15 @@ We used a one-liner to create files and folders.
 
 **TODO**: Write a one-liner that creates 13 folders and in each folder creates a subfolder named `slides/` and two files called `notes.txt` and `resources.txt`.
 
-Access the `rename/` subfolder. Copy files in `src/` in the current folder:
+If you haven't already cloned the repository clone it using the command:
+
+```
+git clone https://github.com/razvand/linux-fundamentals.git
+```
+
+Enter the `linux-fundamentals/` folder, then enter the `files-02/` subfolder, then the `rename/` subfolder.
+
+Copy files in `src/` in the current folder:
 
     cp src/* .
 
@@ -243,6 +279,14 @@ Remove new files and copy them again from the `src/` folder:
 **Tough**: As the `student` user, use redirection to write `1` in the `/proc/sys/net/ipv4/ip_forward` file. Write `0` in the `/proc/sys/kernel/randomize_va_space` file.
 
 ### Regular Expressions
+
+If you haven't already cloned the repository clone it using the command:
+
+```
+git clone https://github.com/razvand/linux-fundamentals.git
+```
+
+Enter the `linux-fundamentals/` folder.
 
 We want to use regular expressions to parse the `students.csv` files. Use `grep` to extract the following:
 
