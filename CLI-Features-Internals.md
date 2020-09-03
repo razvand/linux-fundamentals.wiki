@@ -174,15 +174,13 @@ strace -e openat ls
 
 **TODO**: Use `strace` to connect to a running shell instance (you need the shell PID) and monitor the `execve` and `clone` system calls. Run some builtin command and some external commands and see the difference.
 
+<!---
+
 ### Startup Scripts
 
 **Note**: The easiest way to edit files is to use `nano`.
 
-<!---
-
 **TODO**: Edit the `~/.bash_aliases` file and add a persistent alias configuration for the `open` alias running the command `xdg-open`. Use the `alias` shell builtin, see the examples already in `~/.bash_aliases`. Start a new terminal and see if the new alias (`open`) works.
-
---->
 
 **TODO**: Edit the `~/.bashrc` file and create a persistent prompt configuration on a prompt you like. Use the `PS1` environment variable. Create your prompt [here](http://ezprompt.net/). Start a new terminal to see if the new prompt works.
 
@@ -193,6 +191,8 @@ Install [grip]() using the command
 `grip` is now installed in `/home/student/.local/bin`.
 
 **TODO** Edit the `~/.bashrc` file and persistently add `/home/student/.local/bin` to `PATH`. Start a new terminal and run `grip` to see if it works.
+
+--->
 
 ### Shell Keyboard Shortcuts
 
