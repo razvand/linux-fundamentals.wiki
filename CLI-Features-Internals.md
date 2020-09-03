@@ -197,20 +197,23 @@ Install [grip]() using the command
 ### Shell Keyboard Shortcuts
 
 Summary of shell keyboard shortcuts:
+* `Ctrl+r`: reverse history search
+* `!!`: the last command
+* `Alt+.`: the last argument of the last command
 * `Ctrl+a`: beginning of line
 * `Ctrl+e`: end of line
 * `Ctrl+b`: back one character
 * `Ctrl+f`: forward one character
 * `Alt+b`: back one word
 * `Alt+f`: forward one word
-* `Ctrl+d`: delete next word
-* `Ctrl+Backspace`: delete previous word
+* `Alt+d`: delete next word
+* `Alt+Backspace`: delete previous word
+* `Ctrl+d` (when editing a command): delete next character
+* `Backspace`: delete previous character
 * `Ctrl+k`: remove until the end of line
 * `Ctrl+u`: remove until the beginning of line
 * `Ctrl+c`: cancel command
-* `Ctrl+d`: EOF (end input, close shell)
-* `!!`: the last command
-* `Alt+.`: the last argument of the last command
+* `Ctrl+d` (without: EOF (end input, close shell)
 
 **TODO**: Run `fdisk -l` to list partitions. It doesn't work; you need to run `sudo fdisk -l`. Update the command above with as few actions as possible.
 
