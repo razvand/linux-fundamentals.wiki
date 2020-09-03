@@ -213,7 +213,7 @@ Summary of shell keyboard shortcuts:
 * `Ctrl+k`: remove until the end of line
 * `Ctrl+u`: remove until the beginning of line
 * `Ctrl+c`: cancel command
-* `Ctrl+d` (without: EOF (end input, close shell)
+* `Ctrl+d` (with no command, empty prompt): EOF (end input, close shell)
 
 **TODO**: Run `fdisk -l` to list partitions. It doesn't work; you need to run `sudo fdisk -l`. Update the command above with as few actions as possible.
 
