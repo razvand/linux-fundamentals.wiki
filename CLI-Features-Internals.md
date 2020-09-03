@@ -260,5 +260,5 @@ We call these tied commands that can be run in a single line **one-liners**.
 * What is a command? How does a command differ from a tool? Is `ls` a command or a tool? Is `ls -l` a command or a tool?
 * What is a shell builtin?
 * What does section 1 of the man pages consist of? What about section 2?
-* What is the difference between `strace` and `ltrace`?
+* What do we use `strace` for?
 * What is a one-liner?
