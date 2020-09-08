@@ -158,8 +158,6 @@ We can select certain entries after permisions. For example, to list all files w
     find etc/ -type f -perm -111
     find etc/ -type f -perm -111 -exec ls -l {} \;
 
-**TOOD**: Remove execution permissions for all above files.
-
 We can select files after access time, such as:
 
     find etc/ -type f -mtime -25
