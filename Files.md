@@ -103,7 +103,7 @@ If not already created, create a folder named after you.
 
 **TODO**: Create a hierarchy in your folder identical to the one in `~/razvand/first-one/`. Folder must have the same contents (files and folders). Files must have the same content (text).
 
-**TODO**: Create a hierarchy in your folder identical to the one in `~/razvand/second-one/`. Folder must have the same contents (files and folders). Files must have the same content (text).
+**TODO**: Create a hierarchy in your folder identical to the one in `~/razvand/another-one/`. Folder must have the same contents (files and folders). Files must have the same content (text).
 
 **TODO**: Create a copy of the `memories/` folder in another folder named `old-memories/`. Update that folder to match the contents of the folder `~/razvand/old-memories/`. Do not creat the folder from zero, update the contents of the copied folder.
 
