@@ -177,6 +177,8 @@ We can select files after access time, such as:
 
 **TODO**: In any of these folders create files named: `2+2=5>4.txt`, `stick|stones.png`, `him&I.wav`, `lock;stock.avi`, `.translucent`, `-f`, `--help`.
 
+**Hint**: Hidden entries start with `.` (*dot*). To list hidden entries, use `ls -a`; `-a` option stands for *all*, meaning list *all* files, **including** hidden files.
+
 **TODO**: Use `stat` to show information about any of the above files.
 
 **TODO**: Use `stat` to show only the size of these files.
@@ -185,7 +187,7 @@ We can select files after access time, such as:
 
 **TODO**: Use `find` to list all entries with `>` in their names.
 
-**TODO**: Use `find` to list all entries with `;` in their names.
+**TODO**: Use `find` to list all entries with `;` in their names. The only entry with `;` in its name is `lock;stock.avi`.
 
 **TODO**: Use `find` to list all entries with `-` in their names.
 
@@ -194,6 +196,14 @@ We can select files after access time, such as:
 **TODO**: Use `find` combined with `-delete` to remove all entries with `-` in their names.
 
 **TODO**: Remove all the remaining entries in the `weird/` subfolder one by one.
+
+**TODO**: Create a file named `"Hilbert spaces"`; the name has quotes (`"`) in it.
+
+**TODO**: Create a file named `'Escher, Godel, Bach'`; the name has single quotes (`'`) in it.
+
+**TODO**: Create a file named `Break\Rules`; the name has a backslash (`\`) in it.
+
+**Tough**: Create a file named `Hack'n"Slash\Champion""of''the\\World\"Hip\'Hip`. The name has all those characters: backslash (`\`), quotes (`"`), single quotes (`'`). 
 
 #### Do It Yourself
 
