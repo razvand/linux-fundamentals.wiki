@@ -169,6 +169,40 @@ We can select files after access time, such as:
 
 **Tough**: Create 2-3 files with space characters (blanks) in their names in `etc/`. Add some random data to them. Compute the sum of the size of all files in `etc/`.
 
+### Shell Escapes
+
+**TODO**: Create a folder named `weird/`.
+
+**TODO**: In this folder create two new folders named `Sound Bites/`, `Helper*Scripts/`, `~` (*tilde*).
+
+**TODO**: In any of these folders creat files named: `2+2=5>4.txt`, `stick|stones.png`, `him&I.wav`, `lock;stock.avi`, `.translucent`, `-f`, `--help`.
+
+**TODO**: Use `stat` to show information about any of the above files.
+
+**TODO**: Use `stat` to show only the size of these files.
+
+**TODO**: Use `stat` to show both the name and the size of these files separated by comma.
+
+**TODO**: Use `find` to list all entries with `>` in their names.
+
+**TODO**: Use `find` to list all entries with `;` in their names.
+
+**TODO**: Use `find` to list all entries with `-` in their names.
+
+**TODO**: Use `find` combined with `-exec` and `stat` to show the name and size of all entries with `&` in their names.
+
+**TODO**: Use `find` combined with `-delete` to remove all entries with `-` in their names.
+
+**TODO**: Remove all the remaining entries in the `weird/` subfolder one by one.
+
+#### Do It Yourself
+
+**TODO**: Create your own weirdly named files and folders. Use as many shell metacharacters as possible in their names.
+
+**TODO**: Use `ls`, `tree`, `find` to traverse / inspect the created files and folder.
+
+**TODO**: Remove all created entries one by one.
+
 ### Archives
 
 If you haven't already cloned the repository clone it using the command:
