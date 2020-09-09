@@ -173,9 +173,9 @@ We can select files after access time, such as:
 
 **TODO**: Create a folder named `weird/`.
 
-**TODO**: In this folder create two new folders named `Sound Bites/`, `Helper*Scripts/`, `~` (*tilde*).
+**TODO**: In this folder create subfolders named `Sound Bites/`, `Helper*Scripts/`, `~` (*tilde*).
 
-**TODO**: In any of these folders creat files named: `2+2=5>4.txt`, `stick|stones.png`, `him&I.wav`, `lock;stock.avi`, `.translucent`, `-f`, `--help`.
+**TODO**: In any of these folders create files named: `2+2=5>4.txt`, `stick|stones.png`, `him&I.wav`, `lock;stock.avi`, `.translucent`, `-f`, `--help`.
 
 **TODO**: Use `stat` to show information about any of the above files.
 
