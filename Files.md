@@ -231,7 +231,7 @@ We usually create `.zip`, `.tar`, and `.tar.gz` files. Use the commands below to
 
 ```
 tar cvf qemu-share.tar /usr/share/qemu
-tar czvf qemu-share.tar.gz /use/share/qemu
+tar czvf qemu-share.tar.gz /usr/share/qemu
 zip -r qemu-share.zip /usr/share/qemu
 ```
 
