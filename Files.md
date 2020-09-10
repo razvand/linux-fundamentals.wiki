@@ -278,7 +278,7 @@ We use `command > file` to redirect the output of `command` to `file`. We use `c
 
 Use the command below to trace system calls for `ls -l`:
 
-    strace -e open ls -l
+    strace -e openat ls -l
 
 **TODO**: Redirect `ls` output (i.e. standard output) to `ls.out` and `strace` output (i.e. standard error) to `strace.out`.
 
